@@ -6,9 +6,7 @@
 
 <p align="center">
   I build personal projects across macOS, iOS, Android, and the web.<br>
-  My work spans productivity tools, Chinese learning apps, and a 3D fishing game.<br><br>
-  全栈工程师、独立开发者。做效率工具、中文学习应用，也在开发一款 3D 钓鱼模拟器。<br>
-  从产品设计、客户端到后端，持续打磨自己的项目。
+  My work spans productivity tools, Chinese learning apps, and a 3D fishing game.
 </p>
 
 <p align="center">
@@ -25,7 +23,6 @@
     <h3>Castmere</h3>
     <p><strong>3D fishing simulator</strong> &nbsp; <code>iOS &amp; Android</code> &nbsp; <code>In development</code></p>
     <p>A personal game project built in Godot. Castmere brings together 3D waterside environments, different fishing techniques, and hands-on casting and reeling.</p>
-    <p>使用 Godot 开发的 3D 钓鱼模拟器，探索水边场景、不同钓法和抛竿收线体验，面向 iOS 与 Android。</p>
   </td>
 </tr>
 </table>
